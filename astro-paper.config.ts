@@ -23,7 +23,7 @@ export default defineAstroPaperConfig({
     showBackButton: true,
     editPost: {
       enabled: true,
-      url: "https://github.com/xuncheng/xuncheng.github.io/edit/source/",
+      url: "https://github.com/xuncheng/xuncheng.github.io/edit/main/",
     },
     search: "pagefind",
     toc: true,
