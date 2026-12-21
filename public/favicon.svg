@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect class="bg" x="10" y="10" width="108" height="108" rx="24" stroke-width="8" />
+  <path class="mark" d="M40 40L88 88M88 40L40 88" stroke-width="12" stroke-linecap="round" />
+  <style>
+    .bg { stroke: #1f2937; fill: #fdfdfd; }
+    .mark { stroke: #006cac; }
+    @media (prefers-color-scheme: dark) {
+      .bg { stroke: #e5e7eb; fill: #212737; }
+      .mark { stroke: #ff6b01; }
+    }
+  </style>
+</svg>

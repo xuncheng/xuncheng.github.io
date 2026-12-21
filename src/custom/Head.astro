@@ -1,0 +1,17 @@
+---
+// Rendered in <head> on every page, after the theme's own tags.
+import "katex/dist/katex.min.css";
+
+type Props = {
+  title: string;
+  description: string;
+};
+---
+
+<style is:global>
+  .app-prose .katex-display {
+    color: var(--foreground);
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+</style>
